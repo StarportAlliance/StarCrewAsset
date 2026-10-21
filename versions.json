@@ -2,16 +2,23 @@
   "version": 1,
   "versions": [
     {
-      "versionLabel": "2026.9.5",
+      "versionLabel": "v19s",
       "manifestId": 990035194164819049,
-      "publishedAt": "2026-09-05T00:27:21+00:00",
-      "tags": [ "最新", "推荐" ],
+      "publishedAt": "2026-09-29T17:00:37+00:00",
+      "tags": [],
       "unavailable": false
     },
     {
-      "versionLabel": "2026.8.13",
+      "versionLabel": "v18s",
       "manifestId": 1397756378225229500,
       "publishedAt": "2026-08-18T17:00:18+00:00",
+      "tags": [],
+      "unavailable": false
+    },
+    {
+      "versionLabel": "v17.4s",
+      "manifestId": 7623608153396667062,
+      "publishedAt": "2026-06-05T23:00:41+00:00",
       "tags": [],
       "unavailable": false
     }
