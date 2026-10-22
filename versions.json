@@ -21,6 +21,48 @@
       "publishedAt": "2026-06-05T23:00:41+00:00",
       "tags": [],
       "unavailable": false
+    },
+    {
+      "versionLabel": "v17.3s",
+      "manifestId": 1536693410725915190,
+      "publishedAt": "2026-03-31T23:00:41+00:00",
+      "tags": [],
+      "unavailable": false
+    },
+    {
+      "versionLabel": "v17.2s",
+      "manifestId": 8416065559776121687,
+      "publishedAt": "2026-03-17T18:02:41+00:00",
+      "tags": [],
+      "unavailable": false
+    },
+    {
+      "versionLabel": "v17.1s",
+      "manifestId": 4410777856634508725,
+      "publishedAt": "2025-11-18T18:00:22+00:00",
+      "tags": [],
+      "unavailable": false
+    },
+    {
+      "versionLabel": "v17.0.1s",
+      "manifestId": 8211160250976433178,
+      "publishedAt": "2025-10-14T17:02:49+00:00",
+      "tags": [],
+      "unavailable": false
+    },
+    {
+      "versionLabel": "v17s?",
+      "manifestId": 1036785719219156480,
+      "publishedAt": "2025-10-03T22:08:22+00:00",
+      "tags": [],
+      "unavailable": true
+    },
+    {
+      "versionLabel": "v17s",
+      "manifestId": 4146372421172743268,
+      "publishedAt": "2025-09-09T17:00:21+00:00",
+      "tags": [],
+      "unavailable": false
     }
   ]
 }
